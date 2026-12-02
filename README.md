@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # English Class — Language School Management System
 
 **Project Author:** Meraj Kazemi  
@@ -58,3 +59,4 @@ The original project documentation includes screenshots of the following section
 ## Project Status
 
 This is an academic project for an English language school management system. The repository documentation can be expanded with setup screenshots, database instructions, and additional project details as the project is completed.
+=======
